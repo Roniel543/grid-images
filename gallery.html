@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes Optimizadas</title>
+    <link rel="stylesheet" href="gallery.css">
+    <meta name="description" content="Galería de imágenes optimizadas con técnicas modernas WebP, AVIF y responsive design">
+</head>
+<body>
+    <div class="gallery-container">
+        <!-- Header con información -->
+        <header class="gallery-header">
+            <h1 class="gallery-title">Galería Optimizada</h1>
+            <p class="gallery-subtitle">Imágenes con reducción del 96% en peso</p>
+            <div class="optimization-badge">
+                <span class="badge-icon">⚡</span>
+                <span>WebP + AVIF</span>
+            </div>
+        </header>
+
+        <!-- Grid principal de imágenes -->
+        <main class="gallery-main">
+            <div class="image-grid">
+                <!-- Imagen 1: Realidad Virtual -->
+                <div class="image-card card-1">
+                    <div class="card-inner">
+                        <div class="image-wrapper">
+                            <picture>
+                                <source srcset="img/avif/img01.avif" type="image/avif">
+                                <source srcset="img/webp/img01.webp" type="image/webp">
+                                <img src="img/optimized/img01-1200.jpg" 
+                                     alt="Mujer con casco de realidad virtual" 
+                                     loading="lazy"
+                                     srcset="img/optimized/img01-600.jpg 600w, img/optimized/img01-1200.jpg 1200w"
+                                     sizes="(max-width: 768px) 600px, 1200px">
+                            </picture>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3>Realidad Virtual</h3>
+                                    <p>Inmersión tecnológica</p>
+                                    <div class="tech-tags">
+                                        <span class="tag webp">WebP</span>
+                                        <span class="tag avif">AVIF</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="info-row">
+                                <span class="label">Original:</span>
+                                <span class="value original">18.7 MB</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Optimizado:</span>
+                                <span class="value optimized">493 KB</span>
+                            </div>
+                            <div class="info-row highlight">
+                                <span class="label">Reducción:</span>
+                                <span class="value reduction">97%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 2: Trabajo Remoto -->
+                <div class="image-card card-2">
+                    <div class="card-inner">
+                        <div class="image-wrapper">
+                            <picture>
+                                <source srcset="img/avif/img02.avif" type="image/avif">
+                                <source srcset="img/webp/img02.webp" type="image/webp">
+                                <img src="img/optimized/img02-1200.jpg" 
+                                     alt="Mujer trabajando en laptop" 
+                                     loading="lazy"
+                                     srcset="img/optimized/img02-600.jpg 600w, img/optimized/img02-1200.jpg 1200w"
+                                     sizes="(max-width: 768px) 600px, 1200px">
+                            </picture>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3>Trabajo Remoto</h3>
+                                    <p>Productividad digital</p>
+                                    <div class="tech-tags">
+                                        <span class="tag webp">WebP</span>
+                                        <span class="tag avif">AVIF</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="info-row">
+                                <span class="label">Original:</span>
+                                <span class="value original">11.3 MB</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Optimizado:</span>
+                                <span class="value optimized">535 KB</span>
+                            </div>
+                            <div class="info-row highlight">
+                                <span class="label">Reducción:</span>
+                                <span class="value reduction">95%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 3: Tecnología -->
+                <div class="image-card card-3">
+                    <div class="card-inner">
+                        <div class="image-wrapper">
+                            <picture>
+                                <source srcset="img/avif/img03.avif" type="image/avif">
+                                <source srcset="img/webp/img03.webp" type="image/webp">
+                                <img src="img/optimized/img03-1200.jpg" 
+                                     alt="Mujer con tablet y tecnología" 
+                                     loading="lazy"
+                                     srcset="img/optimized/img03-600.jpg 600w, img/optimized/img03-1200.jpg 1200w"
+                                     sizes="(max-width: 768px) 600px, 1200px">
+                            </picture>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3>Tecnología</h3>
+                                    <p>Innovación digital</p>
+                                    <div class="tech-tags">
+                                        <span class="tag webp">WebP</span>
+                                        <span class="tag avif">AVIF</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <div class="info-row">
+                                <span class="label">Original:</span>
+                                <span class="value original">12.0 MB</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="label">Optimizado:</span>
+                                <span class="value optimized">472 KB</span>
+                            </div>
+                            <div class="info-row highlight">
+                                <span class="label">Reducción:</span>
+                                <span class="value reduction">96%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer con estadísticas -->
+        <footer class="gallery-footer">
+            <div class="stats-summary">
+                <div class="stat-item">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <span class="stat-number">96%</span>
+                        <span class="stat-label">Reducción Promedio</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-content">
+                        <span class="stat-number">42MB</span>
+                        <span class="stat-label">→ 1.5MB</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-content">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Imágenes Optimizadas</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

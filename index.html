@@ -3,58 +3,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grid Hermoso 3x3</title>
+    <title>Grid Hermoso - Optimización de Imágenes</title>
     <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Proyecto de optimización de imágenes con técnicas modernas: WebP, AVIF, lazy loading y responsive images">
 </head>
 <body>
     <div class="container">
-        <h1>Grid Hermoso 3x3</h1>
-        <div class="grid-container">
-            <div class="grid-item image-item item-1">
-                <img src="img/img01.jpg" alt="Imagen 1">
-                <div class="image-overlay">
-                    <h3>Imagen 1</h3>
+        <header class="hero-section">
+            <h1 class="hero-title">Optimización de Imágenes</h1>
+            <p class="hero-subtitle">Proyecto académico - Técnicas modernas de desarrollo web</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">96%</span>
+                    <span class="stat-label">Reducción</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">42MB</span>
+                    <span class="stat-label">→ 1.5MB</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Imágenes</span>
                 </div>
             </div>
-            <div class="grid-item image-item item-2">
-                <img src="img/img02.jpg" alt="Imagen 2">
-                <div class="image-overlay">
-                    <h3>Imagen 2</h3>
+        </header>
+
+        <section class="techniques-section">
+            <h2>Técnicas Implementadas</h2>
+            <div class="techniques-grid">
+                <div class="technique-card">
+                    <div class="technique-icon">🎯</div>
+                    <h3>Picture Element</h3>
+                    <p>Fallbacks WebP/AVIF</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">📱</div>
+                    <h3>Responsive Images</h3>
+                    <p>srcset y sizes</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">⚡</div>
+                    <h3>Lazy Loading</h3>
+                    <p>Carga diferida</p>
+                </div>
+                <div class="technique-card">
+                    <div class="technique-icon">🗜️</div>
+                    <h3>Compresión</h3>
+                    <p>Formatos modernos</p>
                 </div>
             </div>
-            <div class="grid-item image-item item-3">
-                <img src="img/img03.jpg" alt="Imagen 3">
-                <div class="image-overlay">
-                    <h3>Imagen 3</h3>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Galería Optimizada</h2>
+            <div class="gallery-grid">
+                <!-- Imagen 1: Realidad Virtual -->
+                <div class="gallery-item item-1">
+                    <div class="image-container">
+                        <picture>
+                            <source srcset="img/avif/img01.avif" type="image/avif">
+                            <source srcset="img/webp/img01.webp" type="image/webp">
+                            <img src="img/optimized/img01-1200.jpg" 
+                                 alt="Mujer con casco de realidad virtual" 
+                                 loading="lazy"
+                                 srcset="img/optimized/img01-600.jpg 600w, img/optimized/img01-1200.jpg 1200w"
+                                 sizes="(max-width: 768px) 600px, 1200px">
+                        </picture>
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h3>Realidad Virtual</h3>
+                                <p>WebP/AVIF</p>
+                                <div class="tech-badges">
+                                    <span class="badge">WebP</span>
+                                    <span class="badge">AVIF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 2: Trabajo Remoto -->
+                <div class="gallery-item item-2">
+                    <div class="image-container">
+                        <picture>
+                            <source srcset="img/avif/img02.avif" type="image/avif">
+                            <source srcset="img/webp/img02.webp" type="image/webp">
+                            <img src="img/optimized/img02-1200.jpg" 
+                                 alt="Mujer trabajando en laptop" 
+                                 loading="lazy"
+                                 srcset="img/optimized/img02-600.jpg 600w, img/optimized/img02-1200.jpg 1200w"
+                                 sizes="(max-width: 768px) 600px, 1200px">
+                        </picture>
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h3>Trabajo Remoto</h3>
+                                <p>WebP/AVIF</p>
+                                <div class="tech-badges">
+                                    <span class="badge">WebP</span>
+                                    <span class="badge">AVIF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 3: Tecnología -->
+                <div class="gallery-item item-3">
+                    <div class="image-container">
+                        <picture>
+                            <source srcset="img/avif/img03.avif" type="image/avif">
+                            <source srcset="img/webp/img03.webp" type="image/webp">
+                            <img src="img/optimized/img03-1200.jpg" 
+                                 alt="Mujer con tablet y tecnología" 
+                                 loading="lazy"
+                                 srcset="img/optimized/img03-600.jpg 600w, img/optimized/img03-1200.jpg 1200w"
+                                 sizes="(max-width: 768px) 600px, 1200px">
+                        </picture>
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h3>Tecnología</h3>
+                                <p>WebP/AVIF</p>
+                                <div class="tech-badges">
+                                    <span class="badge">WebP</span>
+                                    <span class="badge">AVIF</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="grid-item image-item item-4">
-                <img src="img/img04.jpg" alt="Imagen 4">
-                <div class="image-overlay">
-                    <h3>Imagen 4</h3>
+        </section>
+
+        <section class="results-section">
+            <h2>Resultados de Optimización</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-icon">📊</div>
+                    <h3>Realidad Virtual</h3>
+                    <div class="result-stats">
+                        <div class="stat-row">
+                            <span>Original:</span>
+                            <span class="original-size">18.7 MB</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>Optimizado:</span>
+                            <span class="optimized-size">493 KB</span>
+                        </div>
+                        <div class="stat-row highlight">
+                            <span>Reducción:</span>
+                            <span class="reduction">97%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-icon">💼</div>
+                    <h3>Trabajo Remoto</h3>
+                    <div class="result-stats">
+                        <div class="stat-row">
+                            <span>Original:</span>
+                            <span class="original-size">11.3 MB</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>Optimizado:</span>
+                            <span class="optimized-size">535 KB</span>
+                        </div>
+                        <div class="stat-row highlight">
+                            <span>Reducción:</span>
+                            <span class="reduction">95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-icon">🔬</div>
+                    <h3>Tecnología</h3>
+                    <div class="result-stats">
+                        <div class="stat-row">
+                            <span>Original:</span>
+                            <span class="original-size">12.0 MB</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>Optimizado:</span>
+                            <span class="optimized-size">472 KB</span>
+                        </div>
+                        <div class="stat-row highlight">
+                            <span>Reducción:</span>
+                            <span class="reduction">96%</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="grid-item image-item item-5">
-                <img src="img/img05.jpg" alt="Imagen 5">
-                <div class="image-overlay">
-                    <h3>Imagen 5</h3>
+        </section>
+
+        <section class="tools-section">
+            <h2>Herramientas Utilizadas</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">🎨</div>
+                    <h3>Squoosh.app</h3>
+                    <p>Conversión a WebP y AVIF, compresión de imágenes</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🗜️</div>
+                    <h3>TinyPNG</h3>
+                    <p>Compresión adicional de imágenes PNG</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📈</div>
+                    <h3>PageSpeed Insights</h3>
+                    <p>Medición de rendimiento antes y después</p>
                 </div>
             </div>
-            <div class="grid-item image-item item-6">
-                <img src="img/img06.jpg" alt="Imagen 6">
-                <div class="image-overlay">
-                    <h3>Imagen 6</h3>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <h3>Proyecto de Optimización de Imágenes</h3>
+                <p>Técnicas modernas de desarrollo web - Reducción del 96% en peso de imágenes</p>
+                <div class="footer-stats">
+                    <span>42 MB → 1.5 MB</span>
+                    <span>•</span>
+                    <span>WebP + AVIF</span>
+                    <span>•</span>
+                    <span>Responsive Design</span>
                 </div>
             </div>
-            <div class="grid-item image-item item-7">
-                <img src="img/img07.jpg" alt="Imagen 7">
-                <div class="image-overlay">
-                    <h3>Imagen 7</h3>
-                </div>
-            </div>
-            <div class="grid-item empty-item item-8"></div>
-            <div class="grid-item empty-item item-9"></div>
-        </div>
+        </footer>
     </div>
 </body>
 </html>
